@@ -1,0 +1,58 @@
+
+
+.btn5{
+  margin-top:-600px;
+  font-size: 1rem;
+  padding: .5rem 1rem;
+  border-radius: .5rem;
+  font-weight: 400;
+  background: #EEF7FE;
+  color: #22215B;
+  cursor: pointer;
+  margin-left: 1000px
+}
+
+
+
+bbutton {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button a {
+  color: white;
+  text-decoration: none;
+}
+
+/* Кнопка "Обновить" */
+.btn {
+  background: linear-gradient(135deg, #4CAF50, #81C784);
+  box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #388E3C, #66BB6A);
+  transform: scale(1.05);
+}
+
+/* Кнопка "Удалить" */
+.btn2 {
+  background: linear-gradient(135deg, #E53935, #EF5350);
+  box-shadow: 0 4px 10px rgba(239, 83, 80, 0.3);
+}
+
+.btn2:hover {
+  background: linear-gradient(135deg, #C62828, #E57373);
+  transform: scale(1.05);
+}
+
+
+
+
+

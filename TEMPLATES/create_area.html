@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>createarea</title>
+</head>
+<body>
+<form method="POST">
+    {% csrf_token %}
+    {{ area_form.as_p }}
+    <button type="submit">Создать блог</button>
+</form>
+</body>
+</html>

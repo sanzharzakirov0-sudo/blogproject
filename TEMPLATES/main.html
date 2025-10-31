@@ -1,0 +1,18 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Админка</title>
+    <link rel="stylesheet" href="{%static 'main.css' %}">
+</head>
+<body>
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Создать блог</button>
+</form>
+
+<button class="btn5"><a href="http://127.0.0.1:8000/#">Вернуться в главную страницу</a></button>
+</body>
+</html>
